@@ -1,0 +1,9 @@
+Product_ID,Product_Name,Category,Sustainability_Rating,Average_Storage_Life,Average_Weight_Per_Unit,Harvesting_Region
+1,Tuna,Fish,High,7,1.2,Atlantic
+2,Salmon,Fish,High,5,1.5,Pacific
+3,Mackerel,Fish,Medium,6,1.1,Indian Ocean
+4,Shrimp,Shellfish,High,4,0.3,Atlantic
+5,Lobster,Crustacean,High,3,0.7,Pacific
+6,Oyster,Mollusk,Medium,5,0.5,Indian Ocean
+7,Crab,Crustacean,High,4,0.8,Atlantic
+8,Squid,Mollusk,Medium,6,0.9,Pacific
